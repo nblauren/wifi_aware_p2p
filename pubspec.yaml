@@ -1,0 +1,31 @@
+name: wifi_aware_p2p
+description: >-
+  Flutter plugin for Wi-Fi Aware (NAN) peer-to-peer discovery and communication.
+  Enables direct device-to-device messaging and data transfer without internet,
+  access points, or servers.
+version: 0.1.0
+homepage: https://github.com/nblaurenciana/wifi_aware_p2p
+repository: https://github.com/nblaurenciana/wifi_aware_p2p
+issue_tracker: https://github.com/nblaurenciana/wifi_aware_p2p/issues
+
+environment:
+  sdk: ^3.0.0
+  flutter: ">=3.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  plugin:
+    platforms:
+      android:
+        package: com.example.wifi_aware_p2p
+        pluginClass: WifiAwareP2pPlugin
+      ios:
+        pluginClass: WifiAwareP2pPlugin
